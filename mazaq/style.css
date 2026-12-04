@@ -1,0 +1,334 @@
+/* ===========================================
+   MAZAQ RESTO CAFÉ | مذاق — Links
+   links.colartdigitalmarketingagency.com/mazaq/
+   Sky teal, berry magenta, plum purple: "the first taste"
+=========================================== */
+
+:root {
+  --teal:      #5fa1bf;
+  --teal-dk:   #3f7f9d;
+  --teal-lt:   #e8f3f8;
+  --berry:     #c80c82;
+  --berry-lt:  #fbe7f3;
+  --plum:      #5d2886;
+  --plum-dk:   #461d66;
+  --plum-lt:   #f1eaf7;
+  --ink:       #2a1d36;
+  --muted:     #7d7388;
+  --bg:        #ffffff;
+  --bg-soft:   #f7f9fb;
+  --line:      rgba(42, 29, 54, .1);
+  --line-hi:   rgba(42, 29, 54, .2);
+  --whatsapp:  #25d366;
+
+  --font: 'Baloo Bhaijaan 2', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --spring: cubic-bezier(.34, 1.56, .64, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; overflow-x: hidden; }
+body {
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.45;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+/* soft wash of the three logo colours behind the hero */
+body::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 520px;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(40% 55% at 85% 18%, rgba(95, 161, 191, .18), transparent 70%),
+    radial-gradient(34% 45% at 12% 30%, rgba(200, 12, 130, .09), transparent 70%),
+    radial-gradient(50% 50% at 50% 95%, rgba(93, 40, 134, .06), transparent 70%);
+}
+a { color: inherit; text-decoration: none; }
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--berry); outline-offset: 3px; border-radius: 12px; }
+
+/* ============ TOP BAR ============ */
+.topbar {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px 20px 0;
+  display: flex;
+  justify-content: flex-end;
+}
+.share {
+  width: 42px; height: 42px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-hi);
+  background: rgba(255, 255, 255, .8);
+  color: var(--plum);
+  transition: background .3s, color .3s, border-color .3s;
+}
+.share:hover { background: var(--plum); border-color: var(--plum); color: #fff; }
+.share svg { width: 17px; height: 17px; }
+
+/* ============ PAGE ============ */
+.page {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0 20px 56px;
+}
+
+/* ============ HERO ============ */
+.hero { text-align: center; padding-top: 4px; }
+.logo {
+  width: clamp(220px, 66vw, 290px);
+  margin: 0 auto;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.logo svg { width: 100%; height: auto; overflow: visible; }
+.logo .ar   { fill: var(--teal); }
+.logo .mk   { fill: var(--berry); transform-box: fill-box; transform-origin: center; }
+.logo .lt   { fill: var(--plum); transform-box: fill-box; transform-origin: center bottom; }
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.tag i { width: 6px; height: 6px; border-radius: 50%; background: var(--berry); }
+.tag span[lang="ar"] { color: var(--teal-dk); }
+
+/* ============ MENU ============ */
+.menu {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 26px;
+  padding: 16px 20px 16px 16px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--plum) 0%, var(--plum-dk) 100%);
+  color: #fff;
+  box-shadow: 0 18px 36px -18px rgba(93, 40, 134, .7);
+  transition: transform .35s var(--ease), box-shadow .35s;
+}
+.menu:hover { transform: translateY(-3px); box-shadow: 0 22px 42px -16px rgba(93, 40, 134, .75); }
+.menu:active { transform: scale(.98); }
+.menu__icon {
+  flex: none;
+  width: 56px; height: 56px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, .14);
+}
+.menu__icon svg { width: 28px; height: 28px; }
+.menu__text { flex: 1; min-width: 0; text-align: left; }
+.menu__en { display: block; font-size: 20px; font-weight: 700; line-height: 1.15; }
+.menu__ar { display: block; font-size: 16px; font-weight: 600; color: #f4c6e3; }
+.menu__go {
+  flex: none;
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--berry);
+  transition: transform .35s var(--spring);
+}
+.menu__go svg { width: 18px; height: 18px; }
+.menu:hover .menu__go { transform: translateX(3px) rotate(-10deg); }
+/* the magenta stroke from the logo sweeps across once */
+.menu::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0; left: -60%;
+  width: 40%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .28), transparent);
+  transform: skewX(-18deg);
+  pointer-events: none;
+}
+
+/* ============ SECTIONS ============ */
+.label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 34px 0 12px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--plum);
+}
+.label span[lang="ar"] { color: var(--teal-dk); }
+.label::after { content: ''; flex: 1; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--teal-lt), transparent); }
+
+.links { list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.link {
+  --tone: var(--teal);
+  --tone-bg: var(--teal-lt);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 70px;
+  padding: 10px 16px 10px 10px;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid var(--line);
+  transition: transform .35s var(--ease), border-color .3s, box-shadow .35s;
+}
+.link:hover { transform: translateY(-2px); border-color: var(--tone); box-shadow: 0 16px 30px -22px rgba(42, 29, 54, .5); }
+.link__icon {
+  flex: none;
+  width: 48px; height: 48px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: var(--tone-bg);
+  color: var(--tone);
+  transition: background .3s, color .3s, transform .45s var(--spring), border-radius .45s var(--spring);
+}
+.link__icon svg { width: 22px; height: 22px; }
+.link:hover .link__icon { background: var(--tone); color: #fff; transform: rotate(-6deg); border-radius: 50%; }
+.link--wa  { --tone: #1ea952; --tone-bg: #e4f8ec; }
+.link--map { --tone: var(--teal-dk); --tone-bg: var(--teal-lt); }
+.link--ig  { --tone: var(--berry); --tone-bg: var(--berry-lt); }
+.link--fb  { --tone: #0866ff; --tone-bg: #e7efff; }
+.link--tt  { --tone: var(--plum); --tone-bg: var(--plum-lt); }
+.link__text { flex: 1; min-width: 0; }
+.link__title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; }
+.link__en { font-size: 17px; font-weight: 700; }
+.link__ar { font-size: 16px; font-weight: 600; color: var(--plum); }
+.link__sub { display: block; font-size: 14px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; direction: ltr; text-align: left; }
+.link__go { flex: none; color: var(--muted); transition: color .3s, transform .35s var(--ease); }
+.link__go svg { width: 18px; height: 18px; }
+.link:hover .link__go { color: var(--tone); transform: translateX(3px); }
+
+/* ============ JOIN (Colart) ============ */
+.listed {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 36px;
+  padding: 16px 16px 16px 20px;
+  border-radius: 20px;
+  border: 1.5px dashed var(--line-hi);
+  background: var(--bg-soft);
+  transition: border-color .3s, background .3s;
+}
+.listed:hover { border-color: var(--whatsapp); background: #fff; }
+.listed__a { display: block; font-size: 17px; font-weight: 700; line-height: 1.3; }
+.listed__icon {
+  flex: none;
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: var(--whatsapp);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  transition: transform .3s var(--ease);
+}
+.listed__icon svg { width: 22px; height: 22px; fill: currentColor; }
+.listed:hover .listed__icon { transform: scale(1.08); }
+
+/* ============ FOOTER ============ */
+.footer {
+  position: relative;
+  z-index: 1;
+  background: var(--plum-dk);
+  color: rgba(255, 255, 255, .62);
+  padding: 26px 20px calc(26px + env(safe-area-inset-bottom, 0px));
+}
+.footer__credits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: 14px;
+  text-align: center;
+}
+.footer__credit { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 2px 6px; }
+.footer__label { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; white-space: nowrap; }
+.footer a { color: #fff; font-weight: 700; border-bottom: 1.5px solid transparent; transition: border-color .3s; }
+.footer a:hover { border-color: var(--teal); }
+.footer__sep { color: rgba(255, 255, 255, .25); }
+@media (max-width: 440px) { .footer__sep { display: none; } .footer__credits { flex-direction: column; } }
+
+/* Toast */
+.toast {
+  position: fixed;
+  left: 50%; bottom: 24px;
+  z-index: 10;
+  transform: translate(-50%, 20px);
+  opacity: 0;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--plum);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  pointer-events: none;
+  transition: opacity .3s, transform .3s var(--ease);
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* ============ ENTRANCE: "the first taste" ============ */
+@media (prefers-reduced-motion: no-preference) {
+  .js .logo path { opacity: 0; }
+  /* 1. مذاق is written right to left, stroke by stroke, the way Arabic is written */
+  .logo.play .ar { animation: writeRtl .75s var(--d) cubic-bezier(.65, 0, .35, 1) both; }
+  /* 2. the magenta marks land on top like sprinkles */
+  .logo.play .mk { animation: sprinkle .65s var(--d) var(--spring) both; }
+  /* 3. Mazaq hops up letter by letter */
+  .logo.play .lt { animation: hop .6s var(--d) var(--spring) both; }
+  .tag  { animation: rise .8s 2.05s var(--ease) both; }
+  .menu { animation: rise .8s 2.15s var(--ease) both; }
+  .menu::after { animation: sheen 1.3s 2.9s ease both; }
+  .label, .links li, .listed { animation: rise .7s var(--ease) both; }
+  .label:nth-of-type(1) { animation-delay: 2.3s; }
+  .links--contact li:nth-child(1) { animation-delay: 2.36s; }
+  .links--contact li:nth-child(2) { animation-delay: 2.42s; }
+  .label:nth-of-type(2) { animation-delay: 2.48s; }
+  .links--follow li:nth-child(1) { animation-delay: 2.54s; }
+  .links--follow li:nth-child(2) { animation-delay: 2.6s; }
+  .links--follow li:nth-child(3) { animation-delay: 2.66s; }
+  .listed { animation-delay: 2.76s; }
+}
+@keyframes writeRtl { from { opacity: 1; clip-path: inset(0 0 0 100%); } to { opacity: 1; clip-path: inset(0 0 0 0); } }
+@keyframes sprinkle {
+  0%   { opacity: 0; transform: translateY(-160%) rotate(-40deg) scale(.5); }
+  70%  { opacity: 1; transform: translateY(10%) rotate(6deg) scale(1.1); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes hop {
+  0%   { opacity: 0; transform: translateY(60%) scale(.85, 1.1); }
+  60%  { opacity: 1; transform: translateY(-8%) scale(1.04, .96); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes rise  { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes sheen { from { left: -60%; } to { left: 130%; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .logo path { opacity: 1 !important; }
+}

@@ -113,5 +113,13 @@ window.COLART_CLIENTS = [
     category: "Coffee Shop",
     logoFit: "cover",
     accent: "yellow"
+  },
+  {
+    slug: "mazaq",
+    name: "Mazaq Resto Café",
+    nameAr: "مذاق",
+    category: "Restaurant & Café",
+    logoFit: "cover",
+    accent: "teal"
   }
 ];
