@@ -121,5 +121,12 @@ window.COLART_CLIENTS = [
     category: "Restaurant & Café",
     logoFit: "cover",
     accent: "teal"
+  },
+  {
+    slug: "africdart",
+    name: "Africdart",
+    category: "African Art",
+    logoFit: "contain",
+    accent: "yellow"
   }
 ];
