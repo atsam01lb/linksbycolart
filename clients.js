@@ -128,5 +128,13 @@ window.COLART_CLIENTS = [
     category: "African Art",
     logoFit: "contain",
     accent: "yellow"
+  },
+  {
+    slug: "aboudecomedy",
+    name: "Aboude Comedy",
+    category: "Comedy",
+    logo: "aboudecomedy/assets/logo.webp",
+    logoFit: "cover",
+    accent: "magenta"
   }
 ];
